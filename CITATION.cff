@@ -1,0 +1,11 @@
+{
+  "cff-version": "1.2.0",
+  "message": "If using these reproduction materials, cite this project and the original study identified in the asset manifest.",
+  "title": "Research-Benchmark",
+  "type": "dataset",
+  "authors": [
+    {
+      "name": "HemaAgent"
+    }
+  ]
+}
